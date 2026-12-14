@@ -1,0 +1,24 @@
+l=list()
+for i in range(5):
+    l.append(int(input("Intro un número: ")))
+l2= list()
+for i in range(len(l)):
+    l2.append(l[i])
+for i in range(4, -1, -1):
+    l2.append(l[i])
+print(l2)
+
+
+
+    #Sumar tots els elements de la llista
+#suma=0
+#for e in l:
+ #   suma= suma + e
+#print("La suma de tots els elements de la llista és: {}".format(suma))
+
+#A cada element de la llista sumar un número llegit
+#k= int(input("Intro el número a sumar : "))
+#for i in range(len(l)):
+#    l[i]= l[i] + k
+#for e in l:
+#    print(e)
