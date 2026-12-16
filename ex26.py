@@ -17,4 +17,4 @@ def gran_llista(l):
 
 # Programa principal
 l = llegir_llista()
-print("{}".format(gran_llista(l)))
+print("{}".format(gran_llista(l))) 
